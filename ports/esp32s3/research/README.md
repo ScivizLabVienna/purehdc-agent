@@ -1,0 +1,14 @@
+# ESP32-S3 assembly-first research transfers
+
+These are optional, freestanding Xtensa LX7 kernels, not part of the production firmware or trusted proof checker. The integer assembly hot paths have independent C11 oracles. No physical Super Mini timing, memory-on-board, RSI or whole-agent assembly claim.
+
+| Source | What is tested | What is not transferred |
+| --- | --- | --- |
+| [HELIOS, arXiv:2612.15743v1](https://arxiv.org/html/2612.15743v1) | Assembly accumulates exact binary votes in five register planes and emits both strict majority and explicit ties. Three fresh QEMU processes each matched 328,800 lane checks. Removing the fifth plane failed. | HBM/PIM implementation and performance; an ordinary majority tree does not preserve exact counts. |
+| [Peter Overmann, Creating Intelligence](https://creatingintelligence.org/) ([preprint](https://arxiv.org/abs/2606.31819), [author code](https://github.com/PeterOvermann/CreatingIntelligence)) | Pair-indexed associative proposals like TAM. The assembly gate independently intersects same-record bitmaps and returns every authorized record ID. In 26,624 exhaustive toy catalogue/query cases, 5,273 pair-only proposals had no matching stored record. In the full harness, 35,072 scoped exact checks matched per QEMU run, with 8,192 synthetic stale requests refused. | Not the full iterative/noise-tolerant TAM algorithm or its reported laptop write throughput. The proposal arm is deliberately bare; its false-hit rate is not the paper's. |
+| [OrbitA, arXiv:2612.16741v1](https://arxiv.org/html/2612.16741v1) and [Boundary Profile DP, arXiv:2612.16720v1](https://arxiv.org/html/2612.16720v1) | Same-alternative witnesses and full scope-qualified set equivalence are useful design constraints. The assembly gate rejects an OR-pooled mutation and separately retains original IDs. | No reproduction of learning or profile DP. No symmetry cache until full inverse witness transport is checked independently. |
+
+## Replay and next bench
+Use the ESP32-S3 toolchain from Zephyr SDK 0.17.2 (Xtensa GCC 12.2.0) and [Espressif QEMU esp_develop_9.2.2_20260417](https://github.com/espressif/qemu/releases/tag/esp-develop-9.2.2-20260417). Set XTENSA_PREFIX (absolute compiler path minus -gcc), QEMU_XTENSA (absolute executable) and LD_LIBRARY_PATH when needed for libslirp. Run each lane's replay.sh. Model executes target assembly, but its timing is not hardware timing.
+
+For a real board, compare direct scan, exact posting-only and TAM-proposal-then-exact gate with the same catalogue, checked output and scope revisions. Account for pair index setup and memory, verify through the independent reference, and keep TAM only if it improves all-in timing without hiding witnesses. Prototype thresholds and exact record semantics are not general semantic proof. Run the existing scalar hardware checks first and time the optional extensions separately.
