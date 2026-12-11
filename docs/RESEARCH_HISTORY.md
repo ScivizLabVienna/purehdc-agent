@@ -1,10 +1,10 @@
 # Pure-HDC research history
 
-Last reviewed: 2026-12-11. See [primary sources and how each was used](SOURCES.md). The public release and numbered research checkpoints use **different version series**. This history is a selected index, not a reconstruction of every missing run. A recorded result does not mean its replay is currently published in this repository.
+Last reviewed: 2026-12-11. See [primary sources and how each was used](SOURCES.md). The public release and numbered research checkpoints use **different version series**. This narrative is a summary. For each recovered version see the [checkpoint index](CHECKPOINTS.md), and for later verified results see [verified updates](LATEST_RESULTS.md). Missing material is explicitly labeled. A recorded result does not mean its replay is currently published in this repository.
 
 ## Before the E18 release: what did not work
 
-The public [lineage and round log](../findings.md) traces the design to E4, E6 and E17. E4 supported exact depth on its controlled substrate yet falsified several tabular hypervector browser variants; E6's XOR-bundled dense-text memory performed near random against BM25. In the 2026-11-21 E17 LoCoMo-style episodic retrieval run, cue-bag TAM reached **5.03% R@10**, versus **54.28%** for BM25 (1,531 pairs). The single distinct-cue control recovered 79/80, pointing to evidence aggregation rather than isolated index recall as the problem in that setup. The sibling [nativehdc benchmark](https://github.com/ScivizLabVienna/nativehdc) tested small language-model attention variants; its negative GHRR language-model result is not a generative capability of this agent.
+The public [lineage and round log](../findings.md) traces the design to E4, E6 and E17. E4 supported exact depth on its controlled substrate yet falsified several tabular hypervector browser variants; E6's XOR-bundled dense-text memory performed near random against BM25. In the 2026-11-21 E17 LoCoMo-style episodic retrieval run, cue-bag TAM reached **5.03% R@10**, versus **54.28%** for BM25 (1,531 pairs). The single distinct-cue control recovered 79/80, pointing to evidence aggregation rather than isolated index recall as the problem in that setup. The sibling [nativehdc benchmark](https://github.com/ScivizLabVienna/nativehdc) tested small language-model attention variants; its trained phase arm used commutative m=1, and its reported nulls are not generative capabilities of this agent. See the [pinned comparison](LATEST_RESULTS.md#related-project-nativehdc).
 
 ## Origin: the E18 demonstrator and v1.0.1
 

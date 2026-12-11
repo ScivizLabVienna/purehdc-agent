@@ -2,7 +2,7 @@
 
 Start with one spare board. The hot Hamming-distance kernel is handwritten Xtensa LX7 assembly; the experiment driver, bank scan, trusted reference and serial reporting remain C. This is a fixed-memory prototype of an HDC primitive, not a port of the whole agent. No Wi-Fi, Bluetooth, PSRAM, heap allocation in the kernel, or floating point in the prototype logic.
 
-**Verified so far:** strict host C11 and undefined-behavior checks matched the coordinate oracle at `-O0/-O2/-O3`; the Zephyr ESP32-S3 image containing the assembly linked. Neither the board boot nor a single Xtensa instruction has been verified on physical hardware. No speedup is claimed.
+**Verified so far:** strict host C11 and undefined-behavior checks matched the coordinate oracle at `-O0/-O2/-O3`; the Zephyr ESP32-S3 image containing the assembly linked. The scalar assembly was also checked in bare-metal QEMU and in a separate full SPI-flash Zephyr v4.5 UART correctness build. The original timed emulator wrapper stalled. Neither board boot nor target timing has been measured on physical hardware. See [tested research arms](research/README.md) and [deployment distinctions](../../docs/LATEST_RESULTS.md#esp32-s3-assembly-firmware-emulation-and-look-ahead).
 
 ## 1. Run the independent host reference
 
