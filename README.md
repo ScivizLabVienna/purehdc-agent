@@ -7,6 +7,12 @@ A minimal, fully operational agent built **entirely** from hyperdimensional comp
 control. No neural networks, no gradients, no GPU, no learned tokenizer, no LLM calls,
 no external vector DB. Pure C11, CPU-only, deterministic (fixed seeds).
 
+## Research history and hardware prototype
+
+- [Research history](docs/RESEARCH_HISTORY.md): early design, negative results, and selected checkpoints through v151.
+- [Primary sources](docs/SOURCES.md): what each paper or dataset supports, and what was tested separately.
+- [ESP32-S3 Super Mini prototype](ports/esp32s3/README.md): fixed-memory C11 oracle and handwritten Xtensa Hamming kernel. Host reference verified and ESP32-S3 firmware cross-built; no physical-board timing yet.
+
 ## What it does (all demonstrated by runnable benchmarks)
 
 | Capability | Artifact | Headline result |

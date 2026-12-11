@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.20.0)
+find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
+project(purehdc_esp32s3_smoke C ASM)
+target_include_directories(app PRIVATE ../main)
+target_sources(app PRIVATE run.c ../main/hdc_smoke.c ../main/hdc_hamming_s3.S)
+target_compile_definitions(app PRIVATE HDC_XTENSA_ASM=1)
+set_source_files_properties(../main/hdc_smoke.c PROPERTIES COMPILE_OPTIONS "-std=c11;-Wpedantic")
