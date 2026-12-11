@@ -1,0 +1,162 @@
+# Pure-HDC checkpoint index
+Scope: recovered project history through v153 (2026-12-11). For new measurements see [verified updates](LATEST_RESULTS.md). This supplements the public [research history](RESEARCH_HISTORY.md), the original [findings log](../findings.md), and [source list](SOURCES.md). Public E-rounds, software releases, and numbered research checkpoints are different series.
+
+**Evidence labels:** **Public** means source or report is already in this repository. **Recovered** or **embedded** means a project checkpoint was located; the row indexes it but does not publish archive bytes or establish independent reproduction. A checkpoint may include multiple tracks with different evidence levels. Missing runs are not inferred. No whole-agent novelty, physical ESP32-S3 speed, or recursive self-improvement (RSI) follows from this index.
+
+## Public lineage and recovered numbered history
+
+| Period | Anchor | Status |
+| --- | --- | --- |
+| E4–E17 | Controlled depth, text retrieval negatives, and the E17 episodic cue investigation are documented in the [findings log](../findings.md). | Public |
+| E18 / v1.0.1 | Original C11 demonstrator, benchmark results, and explicit limits. | [Public reports](../RESULTS.md) |
+| E19 onward | Reproduced public baseline, bit-pair associative lookup, random indexing negative replication, and replay/threshold studies. | [Public round log](../findings.md) |
+| v1–v3 | No standalone artifact in the inspected nested chains. The v4 record describes earlier work and v5 mentions v2 partitioned TAM; do not infer missing results. | Gap / earlier references |
+| v4 | Executable abstraction discovery. | Embedded |
+| v5 | Counterexample-triggered language expansion. | Embedded |
+| v6 | General compositional search and grounding. | Embedded |
+| v7 | Grounded perception, learned transition graphs, and independent data. | Embedded |
+| v8 | Executable language and rule analogy. | Embedded |
+| v9 | Integrated language/grid reasoning and competing hypotheses. | Embedded |
+| v10 | Predictive state abstraction. | Embedded |
+| v11 | Stochastic compositional predictive models. | Embedded |
+| v12 | Recursive separators and continuous-state control. | Embedded |
+| v13 | Adaptive world models. | Embedded |
+| v14 | Integrated grounded mission agent. | Embedded |
+| v15 | Lifted skill discovery. | Embedded |
+| v16 | Relational hypothesis learning and intrinsic exploration. | Embedded |
+| v17 | Noisy relational learning. | Embedded |
+| v18 | Conditional stochastic world models. | Embedded |
+| v19 | Joint latent-state inference. | Embedded |
+| v20 | Unsupervised controlled hidden-state models. | Embedded |
+| v21 | Active sensing in controlled hidden Markov models. | Embedded |
+| v22 | Structural sharing in controlled HMMs. | Embedded |
+| v23 | Evidence-driven predictive structure. | Embedded |
+| v24 | Sequential evidence and online predictive structure. | Embedded |
+| v25 | Online multiscale predictive learning. | Embedded |
+| v26 | Compact temporal prediction. | Embedded |
+| v27 | Shared predictive-state interface. | Embedded |
+| v28 | Predictive planning. | Embedded |
+| v29 | Reusable conditional policies. | Embedded |
+| v30 | Bounded predictive context abstraction. | Embedded |
+| v31 | Relational predictive equivalence. | Embedded |
+| v32 | Online Bayesian state aggregation. | Embedded |
+| v33 | Goal-conditioned predictive abstraction. | Embedded |
+| v34 | Cross-goal predictive abstraction. | Embedded |
+| v35 | Finite action-graph analogies. | Embedded |
+| v36 | Bounded partial analogy in finite action graphs. | Embedded |
+| v37–v40 | Finite predictive-control batch; multiple offline workstreams. | Embedded |
+| v41–v42 | Stochastic predictive transfer and integration. | Embedded |
+| v43–v44 | Early integrated experimental batch; no separate per-version claim. | Embedded |
+| v45 | Associative retrieval under incomplete observations. | Embedded |
+| v46 | Recursive relational rule induction with active counterexamples. | Embedded |
+| v47 | Learned relational operators and bounded language expansion. | Embedded |
+| v48 | Constraint-based formula invention and counterexample-guided composition. | Embedded |
+| v49 | Offline noisy relational program induction. | Embedded |
+| v50 | Unreliable relational inputs and improvement memory. | Embedded |
+| v51 | Hierarchical sensor reliability and evidence-driven method selection. | Embedded |
+| v52 | Unlabeled sensor dependency discovery and budgeted reference sensing. | Embedded |
+| v53 | Overlapping fault structure and risk-aware sensing. | Embedded |
+| v54 | Sparse local fault inference. | Embedded |
+| v55 | Global sparse fault fitting and bounded inference alternatives. | Embedded |
+| v56 | Covariance-aware and direct moment fitting. | Embedded |
+| v57 | Adaptive parity constraints and composite likelihood. | Embedded |
+| v58 | Controlled paired interventions and shared-fault isolation alternatives. | Embedded |
+| v59 | Randomized shared-XOR isolation: better graph recovery did not improve passive decoding. | Recovered |
+| v60 | Reference-free intervention contrasts with imperfect isolation. | Embedded |
+| v61 | Heterogeneous leakage and graded intervention reasoning. | Embedded |
+| v62 | Causal prediction integrated with a historical planner. | Embedded |
+| v63 | Bounded relational program induction on publisher graph structures; successful operator library after authored disconnected contrast, not an RSI or official ILP result. | Embedded |
+| v64 | No standalone checkpoint in the inspected chain (v65 bundles v63). | Gap / earlier references |
+| v65 | Bounded heterogeneous relational synthesis. | Embedded |
+| v66 | Finite-state arithmetic synthesis. | Embedded |
+| v67 | Orientation selection and bounded register synthesis. | Embedded |
+| v68 | Compositional register programs. | Embedded |
+| v69 | Guarded register program synthesis. | Embedded |
+| v70 | Compositional invariant expressions and verified register folds. | Embedded |
+| v71 | Goal-directed typed expression synthesis. | Embedded |
+| v72 | Selective expression reuse and trace-induced loops. | Embedded |
+| v73 | Terminal-observation program synthesis and inferred termination ranks. | Embedded |
+| v74 | Structural loop acceleration. | Embedded |
+| v75 | Affine recurrence compilation and first-hit certificates. | Embedded |
+| v76 | Finite polynomial lifting and invariant drift. | Embedded |
+| v77 | Periodic branch-aware polynomial recurrence summaries. | Embedded |
+| v78 | Certified nonperiodic region transitions. | Embedded |
+| v79 | Multidimensional first-exit summaries and piecewise ranking. | Embedded |
+| v80 | Observation-driven rectangular programs and wrap-aware termination. | Embedded |
+| v81 | Affine partitions and conditional certificates. | Embedded |
+| v82 | Nonlinear partitions and explicit exception hypotheses. | Embedded |
+| v83 | Generated sparse polynomial features and shared native IR. | Embedded |
+| v84 | Integer synthesis and exceptions; v86 notes an incomplete independent rerun of the older sanitizer suite. | Embedded |
+| v85 | Nonordinal multiclass synthesis and exception-aware acceleration. | Embedded |
+| v86 | Handoff finite-grammar, held-out bank and caution about arbitrary exceptions; exact timeout is unknown. | Recovered |
+| v87 | C11 replay of the bounded v86 finite-bank evidence; raw correctness parity excludes runtime. | Recovered |
+| v88 | Quotient syntactic variants by equal observed behavior over a frozen finite bank; not global equivalence. | Recovered |
+| v89 | Crossed acquisition and voting priors on the same diagnostic seeds; mechanism check, not fresh confirmation. | Embedded in v90/v104 |
+| v90 | Parallel retrieval, planning, runtime, uncertainty and solver arms with integration controls. | Recovered |
+| v91 | Added finite automata experiment to the parallel comparison. | Recovered |
+| v92 | Held-out automata and solver checks, audit mathematics, live trace and retrieval controls. | Recovered |
+| v93 | Additional composition, grounding, proof synthesis, replication, risk and timer experiments. | Recovered |
+| v94 | Long timer controls, nonlinear proof checks, correlated reachability and text grounding. | Recovered |
+| v95 | Exact belief-support planning, sealed timer rejection, ClosureBench, and associative memory load pilots. | Recovered |
+| v96 | Dynamic belief planning, typed native trust, proof validation, and fixed-memory streaming prototypes. | Recovered |
+| v97 | Policy bounds, proof scope, revision validity, symbol budget and typed loop. | Recovered |
+| v98 | Closure parsing, Legendre readout, native loop and antichain replay. | Recovered |
+| v99 | Evidence deletion, external plan and fault transfer, ProofWriter and inductive controls. | Recovered |
+| v100 | Large support, policy sensitivity, model equivalence and probabilistic maze. | Recovered |
+| v101 | Capped arenas, robust maze and exact cost/support under matched scope. | Recovered |
+| v102 | Block audits, coffee-model conformance, native frontier deltas and lexical controls. | Recovered |
+| v103 | Clock discovery, native target replay, correlated readings and partial signed proofs. | Recovered |
+| v104 | Binary binding, typed signed proof across revisions, uncertain reset, and XOR alias probes. | Recovered |
+| v105 | Fixed-label exact XOR, proof slicing, reset provenance; fewer hot checks did not imply lower prototype elapsed time. | Recovered |
+| v106 | Matched-width role bundle, delayed audit and hidden observation switch controls. | Recovered |
+| v107 | Explicit native logical modes, finite model inference, and paid observations. | Recovered |
+| v108 | Actual native rule evaluation, Cheese Maze, and bounded ARC structural proposals. | Recovered |
+| v109 | Scoped native completeness, paid unreliable sensing, and exact frozen-batch audits. | Recovered |
+| v110 | Compact encoders, exact integer score bounds, paired controls, and TAM reference preflight. | Recovered |
+| v111 | Dense sharing, pinned Tiger, and proof plus checker versus direct exact computation. | Recovered |
+| v112 | Equal-budget robust observation, ProofWriter source isolation, and ordered witness keys. | Recovered |
+| v113 | Authorized source bridges, live revision replay, fresh authored planning. | Recovered |
+| v114 | Bounded provenance under rule revocation and support-cache variation. | Recovered |
+| v115 | Matched-width calibration, correlation-aware scoped guard, and batch audit. | Recovered |
+| v116 | Native revision-to-decision interface and exact control under correlated reader errors. | Recovered |
+| v117 | Routed XOR aliases, ambiguity, and low-capacity encoding. | Recovered |
+| v118 | Independent clock/evidence contracts, full identity versus unsafe slot-only replay, and denial repairs. | Recovered |
+| v119 | FOLIO grounding boundary, complete injective assignment, and delayed Tiger sensing. | Recovered |
+| v120 | Native wildcard/edit timing, bounded signed repair and correlated reset controls. | Recovered |
+| v121 | Independent published word bank, pinned ProofWriter, and exact group/observation tests. | Recovered |
+| v122 | Exact lazy index and dispatch transfer; signed finite-source proof controls. | Recovered |
+| v123 | Native bounded TAM cycle, temporal proof, and one-wrong-report probing. | Recovered |
+| v124 | Exact proof robustness under faults and calibration drift under hard read cap. | Recovered |
+| v125 | Freeze deterministic acceptance gate and preserve matched-budget selector controls. | Recovered |
+| v126 | Authored error-correcting anchor transport and paid probe reliability; no real ARM timing. | Recovered |
+| v127 | Fixed-point temporal basis and selection-bias control; approximate model not always favored. | Recovered |
+| v128 | Paid native dispatch and matched updater forks; apparent gain did not beat strong frozen/shift controls. | Recovered |
+| v129 | Separate prove-the-output and prove-the-improver criteria; retrospective audit and bounded portfolio tests. | Recovered |
+| v130 | Native C11 cross-kernel comparison, CLUTRR revisions, and published Cassandra control. | Recovered |
+| v131 | ProofWriter admitted/refused raw text, typed Sudoku ranking, and chronological SILSO comparison. | Recovered |
+| v132 | Held-out ProofWriter parser, typed revision protocol, and Cassandra Marking. | Recovered |
+| v133 | FOLIO parser refusal, bounded public Blocksworld, and exact reuse costs. | Recovered |
+| v134 | Exact Boxoban, scoped binder identities, Stand-Tiger, and dynamic rank. | Recovered |
+| v135 | New Boxoban layouts, FOLIO scope, sticky hidden model, and lower-bound cutoff. | Recovered |
+| v136 | Deferred planning checks, exact signed proof, and fixed same-trial reuse. | Recovered |
+| v137 | Hard planning memory cap, missing receipts, priced delay, and typed word-search handoff. | Recovered |
+| v138 | C11 exact abstraction, lease-aware proof, and verified reset handling. | Recovered |
+| v139 | Exact rectangular slider quotient, revocation rebuild, and retained calibration. | Recovered |
+| v140 | Native MiniGrid acquisition, scoped proof slices, and compiled plan reuse. | Recovered |
+| v141 | POPGym exact memory, signed ProofWriter revisions, and bounded Hanoi. | Recovered |
+| v142 | Hidden codebook replay checks with stale and contradictory evidence refusals. | Recovered |
+| v143 | Exact Lights Out GF(2) witnesses and geometry-aware revision controls. | Recovered |
+| v144 | LongMemEval-S/raw-byte ranking and bounded native grounding controls. | Recovered |
+| v145 | Native necessary-letter wildcard guard, longitudinal recall, and BabyAI grounding. | Recovered |
+| v146 | Fresh WordNet native timing, authored temporal revisions, and exact proof cache checks. | Recovered |
+| v147 | Exact flat word-search beat trie in the recorded timing panel; native ambiguity no-go boundary. | Recovered |
+| v148 | Exact projected orthogonal subclass and batched ProofWriter operation-count reduction; timing not measured. | Recovered |
+| v149 | Exact native serial tournament and checked deadline receipts; tiny word bank x86 pilot only. | Recovered |
+| v150 | Checked proof batching crossover at 64; policy gain below stated RSI threshold. | Recovered |
+| v151 | Exact timed proof dispatch; candidate selectors tie fixed choices; preserving orientation necessary for exact witness IDs. | Recovered |
+| v152 | Seven cold lanes. Paid retry delivered fewer exact Facebook-graph answers than context-fixed; scoped proof identities, ordered temporal and relational witnesses. Abstract cap not measured deadline. | Recovered |
+| v153 | Seven cold lanes. Compact directed graph tier index was exact but slower than fixed simple comparators in the x86 pilot. Exact finite proof scopes, lag evidence, and native grounded sequence controls. | Recovered |
+
+## Maintenance and publication
+
+When adding a result, distinguish a public benchmark from a privately archived replay, publisher inputs from project-generated perturbations, and a proposal from an accepted exact output. Record an immutable reproducibility reference where redistribution and access allow, the expected negative controls, and whether evidence is an operation proxy, host timing, emulated firmware run, or physical result. A new numbered entry does not imply a release or adoption.
