@@ -160,3 +160,18 @@ Scope: recovered project history through v153 (2026-12-11). For new measurements
 ## Maintenance and publication
 
 When adding a result, distinguish a public benchmark from a privately archived replay, publisher inputs from project-generated perturbations, and a proposal from an accepted exact output. Record an immutable reproducibility reference where redistribution and access allow, the expected negative controls, and whether evidence is an operation proxy, host timing, emulated firmware run, or physical result. A new numbered entry does not imply a release or adoption.
+
+## December 12, 2026 follow-ups
+
+Each wave below was replayed from its checkout and from a separate archive extraction. “Replayed” means checked within this project; it does not mean that the entire archive is public or that a third party replicated the study. [Results and sources](LATEST_RESULTS.md#december-12-2026-v154v157).
+
+| Checkpoint | Scope and principal result | Evidence |
+| --- | --- | --- |
+| v154 | Exact direct traversal beats positional HDC ranking on authored route requests. The [Rodkin author split](https://huggingface.co/datasets/irodkin/1dCA_r2s20T20) establishes the horizon-eight identifiability control. | Isolated x86 timing; CPU and emulator correctness |
+| v155 | Exact rotation helps a certified cyclic subclass but misses the 2× target. Directed landmark construction loses on [Wiki-Vote](https://snap.stanford.edu/data/wiki-Vote.html); stale bounds lose valid paths. | Isolated x86 timing; exact witness and emulator controls |
+| v156 | Whole-frame CA fault correction under trusted identities; no general macro win on authored [2×2×2 cube](https://github.com/hkociemba/Rubiks2x2x2-OptimalSolver) move-restriction fixtures. | Exact combinatorial and emulator checks; isolated x86 timing |
+| v157 | Exact typed one-shot retention; compact immutable revisions, bounded reasoning, carry-save crossover proxy, and fixed editor still ahead. [Unicode], [IANA] and [Cassandra] provide sourced inputs. | Independent native checks and emulated assembly; costs are counts, not time |
+
+[Unicode]: https://www.unicode.org/reports/tr9/
+[IANA]: https://github.com/eggert/tz/blob/2026d/backward
+[Cassandra]: https://pomdp.org/examples/
