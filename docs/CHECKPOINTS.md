@@ -175,3 +175,14 @@ Each wave below was replayed from its checkout and from a separate archive extra
 [Unicode]: https://www.unicode.org/reports/tr9/
 [IANA]: https://github.com/eggert/tz/blob/2026d/backward
 [Cassandra]: https://pomdp.org/examples/
+
+## December 13, 2026 follow-ups
+
+Each wave was checked within the project in its checkout and from a separate archive extraction. The table indexes results; it does not assert public availability of the raw archives. [Results and sources](LATEST_RESULTS.md#december-13-2026-v158v161).
+
+| Checkpoint | Scope and principal result | Evidence |
+| --- | --- | --- |
+| v158 | Exact reconstruction of a missing intermediate state narrows forecasting ambiguity on the [Rodkin author split](https://huggingface.co/datasets/irodkin/1dCA_r2s20T20). [SPDX release](https://github.com/spdx/license-list-data/releases) controls distinguish retained values from mutation history; split-byte ledger reads are not atomic snapshots. | Eight replayed lanes; exact counts and Xtensa emulator correctness |
+| v159 | A singleton-exception representation is compact on the pinned [IANA DNS TYPE registry](https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml). [ProofWriter](https://aclanthology.org/2021.findings-acl.317/) alternatives can support the same answer yet disagree downstream. | Nine replayed lanes; modeled bytes and operations, native and emulator checks |
+| v160 | [Unicode DerivedCoreProperties](https://www.unicode.org/Public/17.0.0/ucd/DerivedCoreProperties.txt) needs complete overlapping values, not the first row. Signed linked-input and same-source two-hop controls reject stale or pooled evidence. | Nine replayed lanes; exact host and emulator checks, no timing |
+| v161 | [Optdigits](https://doi.org/10.24432/C50P49) exact partial-score certificates prove model stability, not true-label accuracy. [LegHD](https://arxiv.org/abs/2612.00269v1) and typed [ARC-AGI](https://github.com/fchollet/ARC-AGI) transfers give scoped negative controls. | Nine replayed lanes; native and Xtensa emulator correctness, no timing |
