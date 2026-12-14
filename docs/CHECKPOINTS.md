@@ -186,3 +186,15 @@ Each wave was checked within the project in its checkout and from a separate arc
 | v159 | A singleton-exception representation is compact on the pinned [IANA DNS TYPE registry](https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml). [ProofWriter](https://aclanthology.org/2021.findings-acl.317/) alternatives can support the same answer yet disagree downstream. | Nine replayed lanes; modeled bytes and operations, native and emulator checks |
 | v160 | [Unicode DerivedCoreProperties](https://www.unicode.org/Public/17.0.0/ucd/DerivedCoreProperties.txt) needs complete overlapping values, not the first row. Signed linked-input and same-source two-hop controls reject stale or pooled evidence. | Nine replayed lanes; exact host and emulator checks, no timing |
 | v161 | [Optdigits](https://doi.org/10.24432/C50P49) exact partial-score certificates prove model stability, not true-label accuracy. [LegHD](https://arxiv.org/abs/2612.00269v1) and typed [ARC-AGI](https://github.com/fchollet/ARC-AGI) transfers give scoped negative controls. | Nine replayed lanes; native and Xtensa emulator correctness, no timing |
+
+## December 14 additions (v162–v166)
+
+These summaries index verified replays; they do not imply public availability of raw archives or physical hardware measurements. See [results and sources](LATEST_RESULTS.md#december-14-2026-v162v166).
+
+| Checkpoint | Scope and principal result | Evidence |
+| --- | --- | --- |
+| v162 | On [ProofWriter](https://aclanthology.org/2021.findings-acl.317/), a sparse XOR prefilter saved exact reads but added more filter and hash work. [Optdigits](https://doi.org/10.24432/C50P49) interval stability must account for possible ties. | Eight replayed lanes; exact host and Xtensa emulator checks, no timing |
+| v163 | Retained mixed-mask Optdigits packing beat the fastest scalar comparator on the tested x86 host; the same method did not lead on the known-row case. Path counts overstate robust support on an authored [Wiki-Vote](https://snap.stanford.edu/data/wiki-Vote.html) control. | Seven replayed lanes; pinned x86 timing and Xtensa emulator checks |
+| v164 | Disabling native bit-count ISA features reversed the retained mixed Optdigits result. [ProofWriter](https://aclanthology.org/2021.findings-acl.317/) distinguishes an ordered rule-arity pair used by one proof from a pair needed by all proofs. | Eight replayed lanes; pinned x86 timing and AArch64/Xtensa emulator checks |
+| v165 | Inline software bit counting reduced helper overhead but still lost to scalar. An authored typed-rule ranker tied simple exact counts and failed under cue shift. | Eight replayed lanes; pinned x86 timing and AArch32/Xtensa emulator checks |
+| v166 | With equal proof outputs, direct lookup won one-request scopes and exact packing won most larger batches on the tested x86 host. [Creating Intelligence](https://arxiv.org/abs/2606.31819v1) inspired a counterexample to treating similarity as exact membership. | Seven replayed lanes; pinned x86 timing and Xtensa emulator checks |
