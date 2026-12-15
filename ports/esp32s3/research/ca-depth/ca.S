@@ -13,7 +13,9 @@ ca20:
     entry a1, 32
     slli a6, a2, 2
     srli a7, a2, 18
+#ifndef CA_DROP_LEFT_WRAP
     or a6, a6, a7   /* INJECT_LEFT_WRAP */
+#endif
     extui a7, a2, 0, 2
     slli a7, a7, 22
     or a6, a6, a7
