@@ -4,6 +4,7 @@
 #ifndef STORE_H
 #define STORE_H
 #include <stdint.h>
+#include <stddef.h>
 typedef struct { uint32_t D; uint32_t W; uint32_t cap; uint32_t n; uint64_t *keys; uint64_t *vals; uint8_t *used; } store_t;
 void     st_init(store_t *s, uint32_t D, uint32_t cap);
 void     st_free(store_t *s);

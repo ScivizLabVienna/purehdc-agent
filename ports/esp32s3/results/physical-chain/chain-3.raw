@@ -1,0 +1,14 @@
+AGENT_START version=decoded-chain-v2 D=1024 capacity=8 persistence=none
+CASE name=learn_four_literals result=PASS id=-1
+CASE name=known_literal result=PASS id=1
+CASE name=chain_start result=PASS id=1
+CASE name=chain_hop2 result=PASS id=2
+CASE name=chain_hop3 result=PASS id=3
+CASE name=alternative_start result=PASS id=4
+CASE name=alternative_path_abstain result=PASS id=-1
+CASE name=varied_first_output result=PASS id=4
+CASE name=varied_output_propagates_abstention result=PASS id=-1
+CASE name=unseen_relation_abstains result=PASS id=-1
+CASE name=no_flash_persistence result=PASS id=-1
+AGENT_RECEIPT cases=10 failures=0 rows=4 used_bytes=2056 intermediate_ids=chain:1,2,3 alternative:4,-1 varied:4,-1 receipt=78a80e8e scope=decoded-output-chain-alternative-path-abstention
+AGENT_DONE status=PASS failures=0
