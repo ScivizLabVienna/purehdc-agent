@@ -16,6 +16,14 @@ class ReceiptTests(unittest.TestCase):
         self.assertEqual([len(x) for x in v.values()], [24,24,24])
         self.assertEqual(v["c_word"][:3], [100,101,103])
 
+    def test_isolated_rom_reset_rejected_only_after_fixture(self):
+        marker = "rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)"
+        a = example()
+        parse("\n".join([marker] + a))
+        for at in (4, len(a)):
+            with self.subTest(at=at), self.assertRaisesRegex(ValueError, "additional boot"):
+                parse("\n".join(a[:at] + [marker] + a[at:]))
+
     def test_reject_stale_wrong_truncated(self):
         a = example()
         variants = [a[:-1], a[:6]+a[7:], a+a, a+["ESP-ROM:esp32s3"],

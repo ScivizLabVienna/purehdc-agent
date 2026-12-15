@@ -10,6 +10,7 @@ HDC = "HDC_PASS pairs=1024 queries=32 fixture=ffcc7911 arms=3"
 BATCH = re.compile(r"BATCH round=(\d+) slot=(\d+) method=(c_word|c_group|assembly) scans=256 cycles=([1-9]\d*) receipt=5ac1ca85")
 END = re.compile(r"BENCH_PASS rounds=24 methods=3 timer_hz=([1-9]\d*)")
 TAGS = ("HDC_", "BATCH ", "BENCH_")
+ROM_RESET = re.compile(r"^rst:0x[0-9a-f]+ +\([^\r\n]+\), *boot:0x[0-9a-f]+\b", re.IGNORECASE)
 FAULT = re.compile(r"Guru Meditation|(?:task |interrupt )?watchdog (?:timeout|got triggered|reset)|ZEPHYR FATAL ERROR|kernel panic|panic'ed|Brownout detector was triggered", re.IGNORECASE)
 METHODS = ("c_word", "c_group", "assembly")
 ORDERS = list(permutations(METHODS))
@@ -19,7 +20,7 @@ def parse(text):
     if FAULT.search(text):
         raise ValueError("reset/fatal marker in capture")
     lines = [line.strip() for line in text.splitlines()]
-    boot_lines = [i for i,line in enumerate(lines) if line.startswith(("ESP-ROM:", "*** Booting Zephyr"))]
+    boot_lines = [i for i,line in enumerate(lines) if line.startswith(("ESP-ROM:", "*** Booting Zephyr")) or ROM_RESET.match(line)]
     entries = [(i,line) for i,line in enumerate(lines) if line.startswith(TAGS)]
     if not entries or entries[0][1] != HDC:
         raise ValueError("missing or wrong HDC_PASS; this checker expects the stock Zephyr image")
