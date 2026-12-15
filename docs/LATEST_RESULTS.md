@@ -130,3 +130,61 @@ Five checkpoints passed exact local and fresh-archive replays. Only the x86 expe
 - On an authored reporting schedule in [Cassandra Paint](https://www.pomdp.org/examples/paint.95.POMDP), a seven-bit summary preserved all 24,576 single paired corrections; two corrections required at least 11 bits. A 1,948-byte exact store fit both pinned [Unicode Script_Extensions](https://www.unicode.org/reports/tr24/#Data_Files) releases on the tested domain versus 3,700 bytes for dense storage, with extra lookup work. The same first answer did not guarantee the same backup or physical provenance.
 
 No additional relevant preprint was verified in v165 or v166 after the v164 watch. All numbers above retain their individual measured, modeled or emulator scope.
+
+## December 14–15, 2026: v167–v178
+
+Each numbered checkpoint below was checked against its archived replay. Results are limited to the specified workload and evidence class; overlaps, repeated builds and emulated boots are not additional independently sampled workloads. No full-loop physical execution, HDC throughput win or verified recursive self-improvement is established by these checkpoints.
+
+### v167
+
+[ProofWriter](https://aclanthology.org/2021.findings-acl.317/): of 5,451 first proofs lost after singleton withdrawal, 472 conclusions remain provable. A searched backup recovers 439 of those; an indexed search recovers all 472. Independently checked on previously exposed theories; first-witness loss is not proof of absence. **Evidence:** Host replay; separate exact witness kernels in Xtensa emulation.
+
+### v168
+
+Historical [weighted Boolean inference](https://arxiv.org/abs/1304.6810v1) motivated a four-source control: treating shared-proof events as independent created 1,032 false threshold crossings. Changing probe priors erased a small modeled advantage; a fixed exact repair formula tied the adaptive version. **Evidence:** Host controls, modeled work and Xtensa emulator correctness.
+
+### v169
+
+On the [ProofWriter](https://aclanthology.org/2021.findings-acl.317/) depth-5 development split, joint source selection improved on the union of separately cheapest witnesses in 517 of 10,665 same-theory pairs. The development split is not a sealed transfer test. **Evidence:** Independent exact host replay; separate authored Xtensa controls.
+
+### v170
+
+On previously exposed [ProofWriter](https://aclanthology.org/2021.findings-acl.317/) theories, focused cuts avoid all 3,197 broad cap fallbacks but use 2,242,243 modeled work units versus 835,186 for shared-front search. Reducing fallbacks alone did not lower total work. **Evidence:** Host work accounting; separate exact Xtensa checks.
+
+### v171
+
+An authored [multi-index Hamming](https://arxiv.org/abs/1307.2982v3) early-exit test saves exact reads for concentrated near neighbors, but the savings largely disappear for random spread once fallback/index work is counted. An equality-bound shortcut misclassified crafted ties; role-XOR did not beat a strong exact four-hop comparator. **Evidence:** Integer host/Xtensa replay and modeled work, no physical timing.
+
+### v172
+
+A bounded control inspired by [Creating Intelligence v2](https://arxiv.org/abs/2606.31819v2) tests convergence as a clique certificate: it admits 44,341 no-clique cases and misses 1,440 true cliques. Exact source-aware verification remains necessary; this is not a replication of the paper's full architecture. **Evidence:** Independent C11 and JS enumeration; separate Xtensa checks.
+
+### v173
+
+A localized reflection-to-rotation/reflection edit transfers from integer block binding to role-permutation/XOR under a supplied alignment: 32,256 checks across 24 known gauges, preserving cases outside the edited relation. No arbitrary cross-architecture translation or automatic alignment. A separate [LogicSkills](https://aclanthology.org/2026.findings-emnlp.98/) finite countermodel pilot uses independent verification. **Evidence:** Authored exact replay and a finite publisher-grounded host pilot.
+
+### v174
+
+A 96-byte, four-row ledger boots on the ESP32-S3 emulator and matches 95 compiled-in fixture decisions across three launches. It checks revision and ambiguity, but does not yet read commands from external serial input. A zero-distance candidate alone can hide ambiguity. **Evidence:** Real emulator boot, embedded fixture; no board.
+
+### v175
+
+Eight SPI-boot ESP32-S3 emulator launches consume 4,481 UART bytes and match all 149 complete replies; five incomplete frames are silent. A separate forced-advice-error check confirms exact fallback, without saving exact work. Per-boot sequence state does not establish durable write identity. **Evidence:** Emulated serial replay and host verification; no board.
+
+### v176
+
+The native USB firmware target builds reproducibly. Zephyr 4.2 retains a 4 KiB system pool; the separate pinned 4.5 configuration reserves no kernel or libc heap. A typed four-row test validates the host harness, not native USB. An isolated [HAPT](https://doi.org/10.24432/C54G7M) replay passes the 18 selected clear holdout windows. **Evidence:** Board-target compile, host mock and separate Xtensa emulator fixtures.
+
+### v177
+
+Raw [HAPT](https://doi.org/10.24432/C54G7M) windows flow over emulated UART into local integer assembly and the ledger: 1,757 expected replies per build, plus 2,461 in independent sealed tests. The new scalar is not yet a condition on an ordered proof. A diagnostic hash collision distinguishes neither live ownership nor provenance. **Evidence:** Two matched emulated builds and sealed replay.
+
+### v178
+
+The emulator now checks a live owner, revision and admitted test scope before returning a unique ordered two-edge witness. Both emulator builds match 3,091 authored/regression replies and 1,726 independent sealed replies. The pinned [QEMU USB block](https://github.com/espressif/qemu/blob/esp-develop-9.2.2-20260417/hw/misc/esp32c3_jtag.c#L18-L34) cannot transfer native USB bytes. **Evidence:** Emulated UART and separate reproducible board-target compiles; not on silicon.
+
+### v178 follow-on controls
+
+- **Sensor model vs. proof:** In the retrospective [HAPT](https://doi.org/10.24432/C54G7M) evaluation with the frozen threshold, 69,355 of 324,091 stride-one windows lie fully within an unambiguous standing/walking annotation under the tested interval interpretations. There are 64,961 correct decisions, 3,225 abstentions and 1,169 standing windows labelled walking. Windows overlap, so the counts are not independent samples. Two interior windows, one per class, have the same exact motion score; neither more precision nor threshold adjustment can separate that pair by score alone. A proof about a stored model observation is not physical ground truth.
+- **Decision scope:** The guarded command confirms a conjunction of current evidence and a unique caller-chosen path. The scope declaration is not sensor mounting authentication. A separate typed-policy test matched 13,858 host oracle decisions and rejected 972 altered receipts, but the policy did not enter firmware. A current proof also cannot replace acknowledgement of a newer rejected write.
+- **Exact baseline and deployment:** On separate authored schedules based on [SNAP Wiki-Vote](https://snap.stanford.edu/data/wiki-Vote.html), the 648-byte split ledger reduced modeled traffic from 1,333,028 to 1,124,084 bytes in 77,835 mixed-scope commands; this is not a timing result. For the guarded firmware, two relocated native USB board-target builds reproduced the 4.2 and 4.5 image bytes within each profile. No physical USB exchange or board-run result follows. The [reported isolated CA canary](https://github.com/ScivizLabVienna/purehdc-agent/commit/e728a0927b8431f9fbcabd7fbadebb9a363148bd) is separate. Its independent receipt audit matched the canonical results and the deliberate wrap-control rejection; byte-identical copies are not evidence of additional boots.
