@@ -1,0 +1,3 @@
+WITNESS_START suite=TAM-assembly
+WITNESS_RECEIPT magic=54414d31 status=0 exhaustive=35072 ghosts=9364 hits=18277 high=3334 stale=8192 digest=7746673e detail=00000000:00000000 end=feedc0de
+WITNESS_DONE status=PASS
