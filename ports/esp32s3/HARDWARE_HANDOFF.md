@@ -30,13 +30,13 @@ python3 -m venv "$HOME/.venvs/purehdc-zephyr"
 . "$HOME/.venvs/purehdc-zephyr/bin/activate"
 python -m pip install 'west==1.5.0'
 west init -m https://github.com/zephyrproject-rtos/zephyr.git \
-  --mr 413b789deb391d3a37d06b463288a5fe765ee57e "$HOME/purehdc-zephyr-ws"
+  --mr v4.2.0 "$HOME/purehdc-zephyr-ws"
 cd "$HOME/purehdc-zephyr-ws"
 west update
 west zephyr-export
 python -m pip install -r zephyr/scripts/requirements.txt
 west blobs fetch hal_espressif
-git -C zephyr rev-parse HEAD
+test "$(git -C zephyr rev-parse HEAD)" = 413b789deb391d3a37d06b463288a5fe765ee57e || { echo 'Unexpected Zephyr revision'; exit 1; }
 # Set this to the actual SDK 0.17.2 install location.
 export ZEPHYR_SDK_INSTALL_DIR=/absolute/path/to/zephyr-sdk-0.17.2
 export ZEPHYR_TOOLCHAIN_VARIANT=zephyr
