@@ -1,0 +1,6 @@
+/* ESP32-S3 native USB Serial/JTAG console from Zephyr board DTS. */
+/ {
+    chosen { zephyr,console = &usb_serial; };
+};
+&usb_serial { status = "okay"; };
+
