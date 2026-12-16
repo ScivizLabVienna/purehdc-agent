@@ -188,3 +188,56 @@ The emulator now checks a live owner, revision and admitted test scope before re
 - **Sensor model vs. proof:** In the retrospective [HAPT](https://doi.org/10.24432/C54G7M) evaluation with the frozen threshold, 69,355 of 324,091 stride-one windows lie fully within an unambiguous standing/walking annotation under the tested interval interpretations. There are 64,961 correct decisions, 3,225 abstentions and 1,169 standing windows labelled walking. Windows overlap, so the counts are not independent samples. Two interior windows, one per class, have the same exact motion score; neither more precision nor threshold adjustment can separate that pair by score alone. A proof about a stored model observation is not physical ground truth.
 - **Decision scope:** The guarded command confirms a conjunction of current evidence and a unique caller-chosen path. The scope declaration is not sensor mounting authentication. A separate typed-policy test matched 13,858 host oracle decisions and rejected 972 altered receipts, but the policy did not enter firmware. A current proof also cannot replace acknowledgement of a newer rejected write.
 - **Exact baseline and deployment:** On separate authored schedules based on [SNAP Wiki-Vote](https://snap.stanford.edu/data/wiki-Vote.html), the 648-byte split ledger reduced modeled traffic from 1,333,028 to 1,124,084 bytes in 77,835 mixed-scope commands; this is not a timing result. For the guarded firmware, two relocated native USB board-target builds reproduced the 4.2 and 4.5 image bytes within each profile. No physical USB exchange or board-run result follows. The [reported isolated CA canary](https://github.com/ScivizLabVienna/purehdc-agent/commit/e728a0927b8431f9fbcabd7fbadebb9a363148bd) is separate. Its independent receipt audit matched the canonical results and the deliberate wrap-control rejection; byte-identical copies are not evidence of additional boots.
+
+### v179
+
+A fixed request ID selects the endpoint from a currently admitted class rather than letting the caller choose the endpoint. Both emulator builds matched 4,599 main replies each. A valid path to another endpoint is not a valid decision witness. **Evidence:** SPI/UART emulation and independent checking.
+
+### v180
+
+The firmware runs a compiled local tape without host inputs or network access: 62 events plus EOF, five typed decisions and three same-key live updates. Failed replacement can retain recall without granting fresh decision authority. The [HAPT](https://archive.ics.uci.edu/dataset/341/smartphone+based+recognition+of+human+activities+and+postural+transitions) motion policy does not establish physical truth. **Evidence:** Read-only SPI emulation and reproducible target compilation.
+
+### v181
+
+Staged row publication reduced the mutable ledger from 192 to 120 bytes; direct variable-length tape reduced compiled data from 25,544 to 8,315 bytes. Both preserve the nominal decisions. The memory layout relies on fixed disjoint graph rows; changing that premise can break equivalence. **Evidence:** Host and SPI emulator replay; no cycle or peak-stack measurement.
+
+### v182
+
+A fixed source can change class from 1 to 5 and back without reauthorizing an old observation revision. Five decisions remain on the nominal tape; monotonic revision floors survive withdrawal inside a boot. **Evidence:** Host and SPI emulation; no cross-boot persistence.
+
+### v183
+
+Two enrolled sources have separate revision floors. A second eligible owner can block a fresh decision without undoing an otherwise accepted observation: 14 admissions, nine proofs, five competition refusals on the nominal 64-event tape. **Evidence:** Closed fixture in host/Xtensa replay; not consensus or authentication.
+
+### v184
+
+Explicitly closing a boot-local two-source epoch consumes it. Twenty admissions yield three corroborations. Live agreement alone would wrongly allow six additional decisions in the authored case. The graph depth does not change. **Evidence:** Read-only SPI emulation; enrolled identities and timing are fixed inputs.
+
+### v185
+
+An exact four-edge check adds actual bounded depth to the closed local graph. Among 17 eligible pairs: seven proofs, four ties, three absent routes and three invalid scopes. A [SNAP Wiki-Vote](https://snap.stanford.edu/data/wiki-Vote.html) projection shows a local singleton may hide an outside competitor if graph completeness is not established. **Evidence:** Authored firmware emulation and separate publisher-grounded host control.
+
+### v186
+
+Typed classes select the terminal before exact traversal. Nineteen agreed pairs yield ten proofs, two scope-local ties, four absent routes and three invalid scopes. A failure cache inspired by [Thanks for Failing](https://arxiv.org/abs/2612.21487) did not beat the strongest direct or indexed baseline in any of five tested workloads. **Evidence:** SPI emulation and offline workload controls; no RSI inference.
+
+### v187
+
+On 32 fixed paired [PAMAP2](https://archive.ics.uci.edu/dataset/231/pamap2+physical+activity+monitoring) chest/ankle windows, the integrated fixture issues five correct walking proofs and 27 abstentions. Across the wider held-out set, the deployed motion head yields 254 correct, 50 wrong and 656 silent; alternatives improve coverage but are not promoted. **Evidence:** Publisher data replay; selected fixture is not representative and not live sensing.
+
+### v188
+
+The firmware derives class and decision ID again from both freshly admitted owner records before routing. Nominal decisions are unchanged. Retrospective [PAMAP2](https://archive.ics.uci.edu/dataset/231/pamap2+physical+activity+monitoring) to [MHEALTH](https://archive.ics.uci.edu/dataset/319/mhealth+dataset) transfer improves answers within walk/stand but answers many unsupported activities; no new classifier is adopted. **Evidence:** Integrated emulation, reproduced native builds and offline motion checks.
+
+### v189
+
+Compact reports reduce nominal emulated application output from 25,948 to 6,816 bytes without changing material per-event fields. An independent model checked 17,664 fields across six emulator transcripts, and supplemental input covered all 18 typed routes. **Evidence:** Emulated serial volume and reproducible native compilation, not a latency or silicon result.
+
+### v190
+
+The exact LOCAL189 source-only handoff independently reconstructs all 126 nominal reports; two pinned Zephyr build profiles reproduce. An explicit [MHEALTH](https://archive.ics.uci.edu/dataset/319/mhealth+dataset) test yields eight correct decisions, one wrong standing-to-walking call and seven abstentions among 16 declared trials. A finite [Theta](https://arxiv.org/abs/2612.25075v1)-inspired HDC edit needs source ownership; original exact masks are smaller. **Evidence:** Clean builds, mock capture and emulator/host tests only; no new physical validation or RSI.
+
+### Physical fixture scope (separate from v179–v190)
+
+- The [reported physical three-hop fixture](https://github.com/ScivizLabVienna/purehdc-agent/commit/6794392a23f9e12bc38473e480786db1468fecae) has 11 named passing checks, although its printed summary says 10. Independent host replay matched the stored reports. The three stored captures have identical bytes; they do not establish three independent resets.
+- The [separate physical Hamming fixture](https://github.com/ScivizLabVienna/purehdc-agent/commit/2cdb7168b1b314dc6c52cb6b47644bb16fe680bd) reports median 19.534 ms for assembly versus 25.132 ms for the fastest compared C arm for a 256-scan batch (1.29×). This is an isolated kernel batch, not full-agent timing. Neither receipt validates the current motion-to-proof loop or native USB capture of its output.
