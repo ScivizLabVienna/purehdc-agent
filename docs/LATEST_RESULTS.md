@@ -241,3 +241,60 @@ The exact LOCAL189 source-only handoff independently reconstructs all 126 nomina
 
 - The [reported physical three-hop fixture](https://github.com/ScivizLabVienna/purehdc-agent/commit/6794392a23f9e12bc38473e480786db1468fecae) has 11 named passing checks, although its printed summary says 10. Independent host replay matched the stored reports. The three stored captures have identical bytes; they do not establish three independent resets.
 - The [separate physical Hamming fixture](https://github.com/ScivizLabVienna/purehdc-agent/commit/2cdb7168b1b314dc6c52cb6b47644bb16fe680bd) reports median 19.534 ms for assembly versus 25.132 ms for the fastest compared C arm for a 256-scan batch (1.29×). This is an isolated kernel batch, not full-agent timing. Neither receipt validates the current motion-to-proof loop or native USB capture of its output.
+
+### v191
+
+A retrospective [PAMAP2](https://archive.ics.uci.edu/dataset/231/pamap2+physical+activity+monitoring) / [MHEALTH](https://archive.ics.uci.edu/dataset/319/mhealth+dataset) audit distinguished 14 scope refusals from seven semantic abstentions with the same status. Of nine issued decisions all were walking, including one wrong standing-to-walking call. Retrying improved some walking coverage but added wrong decisions; no head was promoted. **Evidence:** Retrospective host checks and separate emulated report controls; not live motion or independent rate estimation.
+
+### v192
+
+Per-site notices and lossless signed deltas reduced a test tape from 24,835 to 6,835 bytes; dropping both sites instead hid four admissions despite identical CLOSE verdicts. In a separate [Weight Space Programming](https://github.com/larsw/wsp-with-theta/commit/ceb16c5f7bc9d2324b7a9490480ab78e88c40667)-inspired edit control, direct typed edits matched the parity patch and used fewer bytes. **Evidence:** Host and read-only SPI emulator tests; no deployment or speed measurement.
+
+### v193
+
+In a fixed [GOTOV v2](https://doi.org/10.4121/12716081.v2) replay, joint nearest pairing recovered 112 previous skew rejections on the original grid and preserved 744 existing admissions. The table-free exact route checker was smaller than the packed-table comparator; a two-slot advisory queue lost a second witness on 12 of 2,638 true ties. **Evidence:** Retrospective pairing, host and isolated Xtensa emulator controls; no physical synchronization or timing claim.
+
+### v194
+
+Mixed-width sample packing saved 672/680 image bytes on a motion replay and 3,024 bytes on an authored tape across two pinned Zephyr profiles. Five/ten proofs stayed unchanged respectively; linked DRAM and static frames stayed unchanged. **Evidence:** Reproducible target builds and independent read-only SPI replay; no silicon speed result.
+
+### v195
+
+A source-only alternate mixed fixture saved 12,000 bytes in both native build profiles; 9,216 signed scalar values and 3,024 report fields matched. A separate nine-proof diagnostic covered all 20 reachable citation edges, not all routes or refusals. **Evidence:** Native build and mock-capture checks, not physical boot or USB.
+
+### v196
+
+Two input histories each cover all 18 typed routes with 20 proofs, two absences and two ties. Only positive citation fields changed across the chosen revision-only variant; negative decisions need the input history. The primary timed input contract admitted none of 15 [HAR70+](https://archive.ics.uci.edu/dataset/780/har70) trials. **Evidence:** Independent host and SPI-emulated receipt replay; dataset intake is not a new classifier.
+
+### v197
+
+A one-frame host ingress shim matched 23,552 frames and 22,080 fields. Stored labels alone would incorrectly reapprove 13 of 23 refused decisions. Same-value graph renewals can preserve the verdict and invalidate every original proof witness. **Evidence:** Host entrypoint and finite proof controls; no new native input or authority change.
+
+### v198
+
+An interactive UART0 fixture matched 24,064 signed frame echoes and 960 event reports on 12 QEMU launches. A final held sample distinguishes an uncertain refusal from a proof; no timeout substitutes for complete input. **Evidence:** Read-only SPI emulator and independent host reference; not physical serial or timing.
+
+### v199
+
+The guest yields on an empty receive queue. Explicit cancellation after seven staged frames preserves the first committed record and discards the unfinished second record; a fresh epoch can prove. Fourteen sessions matched 24,462 sample echoes, 986 event rows and 100 proofs. **Evidence:** Exact/advisory QEMU and host; known record count, no auto-close or transport recovery.
+
+### v200
+
+A standalone source kit reproduces closed replay builds on Zephyr 4.2 and 4.5; the older profile retains a platform pool, but the application does not allocate. A [Theta-LFM3](https://github.com/Dahl404/theta-lfm3/tree/7ef6a6fa08dac0a5960b6e25069d9ce9c6850c54)-inspired atomic edit control favored direct typed patches (one versus 32 payload bytes with matching metadata). **Evidence:** Native compilation, host checks, and one fresh interactive emulator replay; the native kit has no interactive receive path.
+
+### v201
+
+Explicit terminal input removes the need to declare record count in advance. Two exact-only emulator runs preserve prior committed records; ending with seven frames staged does not produce a new admission, CLOSE or proof. A [SP-LoRA](https://arxiv.org/abs/2612.26269v1)-inspired toy shows that unchanged observed contexts cannot certify outside retention. **Evidence:** Bounded host and QEMU controls; no native USB or board result.
+
+### v202
+
+A receiver-only fix emits normal completion for an empty session. Exact and advisory runs matched at 0, 1, 127 and 128 records: 512 event rows, 796 frame echoes and four proofs. A separate 28,800-case typed diamond benchmark shows checking branches independently falsely approves 5,760 absent cases. **Evidence:** Nine QEMU sessions including the original empty control, plus independent host checks. No full-loop board result or RSI.
+
+### Independent dataset replay and separate board fixture
+
+- An [independent replay of the v187 PAMAP2 panel](https://github.com/ScivizLabVienna/purehdc-agent/issues/2#issuecomment-7809716884) reproduced all eight wearer-by-class result cells: 254 correct, 50 wrong and 656 abstentions. All errors were standing-to-walking; the selected 32-window panel had no errors because all 16 standing windows abstained. This is a fixed publisher-data evaluation, not a sensor or board result.
+- A separate [four-fact scalar C persistence fixture](https://github.com/ScivizLabVienna/purehdc-agent/commit/468eb2b8a73a82a9dd3466bf610d8129eca56f5a) reports a physical save and recovery after resets. All six expected outcomes match the published logs, but the three recovery files are identical. This does not independently confirm three resets, power-loss durability, timing, or board validation of the current full loop.
+
+### v202 research controls
+
+A [published 4-by-4 grid](https://pomdp.org/examples/4x4.95.POMDP) gives a bounded temporal test: the 32-bit exact tracker agreed with independent references on 91,297 feasible prefixes and 63,416 zero branches; approximate marginals with the same state width admitted 2,664 impossible branches and lost 502 feasible prefixes. This is not a human activity result. In an [AFTD](https://arxiv.org/abs/2612.25922v1)-inspired authored policy test, exhaustive selection by number of verified obligations missed the named-goal optimum in 4,104 of 262,144 cases. A separate offline editor tournament lost all three synthetic regimes to baselines allowed to skip unused pilot work. Neither demonstrates RSI.
