@@ -1,0 +1,8 @@
+PERSIST_RECOVERY rows=4 mode=read_only
+CASE name=restored_known result=PASS id=1
+CASE name=restored_chain_hop2 result=PASS id=2
+CASE name=restored_chain_hop3 result=PASS id=3
+CASE name=restored_alternative result=PASS id=4
+CASE name=restored_alternative_abstain result=PASS id=-1
+CASE name=restored_unseen_abstain result=PASS id=-1
+PERSIST_DONE mode=recover failures=0
