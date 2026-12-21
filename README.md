@@ -53,3 +53,9 @@ Figures: `python3 scripts/make_figs.py` (stdlib-only) regenerates `figures/*.svg
 Every experiment is deterministic from fixed splitmix64 seeds; repeated runs are
 byte-identical (verified by digest). Raw outputs live in `results/` and are never edited,
 only appended to. Negative results are first-class outputs — see LIMITATIONS.md.
+
+## License
+
+ScivizLab Vienna licenses its original work in this repository under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Third-party code and datasets retain their own terms.
+
+Peter Overmann’s `src/store/tam_bitpair.c`, `src/store/tam_bitpair.h` and the corresponding `tam_bitpair.obj` remain under the [MIT License](THIRD_PARTY_NOTICES.md). Earlier Zenodo deposits retain their published terms.
