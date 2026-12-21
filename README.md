@@ -1,11 +1,25 @@
 # PURE-HDC Agent (E18)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![DOI: 10.5281/zenodo.24477493](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24477493-2676a4.svg)](https://doi.org/10.5281/zenodo.24477493)
+[![C11 on CPU](https://img.shields.io/badge/C11-CPU-197766.svg)](Makefile)
+[![Open issues](https://img.shields.io/github/issues/ScivizLabVienna/purehdc-agent)](https://github.com/ScivizLabVienna/purehdc-agent/issues)
+
 **Published**: v1.0.1 DOI [10.5281/zenodo.24477493](https://doi.org/10.5281/zenodo.24477493) · concept DOI [10.5281/zenodo.24462795](https://doi.org/10.5281/zenodo.24462795) (PDF + code bundle) — source repo mirror: https://github.com/ScivizLabVienna/purehdc-agent
 
 A minimal, fully operational agent built **entirely** from hyperdimensional computing
 (binary HV algebra), a flat-scan topological associative memory, and bounded deterministic
 control. No neural networks, no gradients, no GPU, no learned tokenizer, no LLM calls,
 no external vector DB. Pure C11, CPU-only, deterministic (fixed seeds).
+
+After a restart, the [command-line demo](examples/demo.sh) recalls a [saved fact](results/demo_s1.txt) and [abstains on an unknown one](results/demo_s2.txt).
+
+```text
+QUERY box_a color
+ANSWER box_a |color| red conf=1.0000 provenance=row1
+QUERY mars atmosphere
+ABSTAIN reason=unknown-symbol
+```
 
 ## Research history and hardware prototype
 
