@@ -265,3 +265,46 @@ See [results and sources](LATEST_RESULTS.md#december-1415-2026-v167v178). Raw ar
 | v224 | Two frozen UART0 workload strata match exactly. Prospective board receipt readiness separates same-device image/boot/USB/terminal evidence from timing. | Archived emulator replay and synthetic checklist only. |
 | v225 | Standalone tie/restoration, without UART restart, reproduces 27 typed reports and 576 echoes against unchanged C11 reference. | Host and archived UART0 reference, not a native USB observation. |
 | v226 | Standalone cancellation reproduces 15 committed reports and 384 echoes including 64 staged; incomplete epoch emits no proof. Exact evidence preserves unknown when stored roles are missing. | Host and authored cases; no physical validation or RSI. |
+
+## December 20–22 follow-ups (v227–v261)
+
+Recovered early-history clarification: standalone v1 proof-of-concept source survives within the recovered v2 package; v2 and v3 packages were located. Their smoke/pilot outputs are not held-out validation. v64 remains a referenced pilot without independent standalone release evidence. Earlier index rows are retained as the historical record of what was known at that time.
+
+| Checkpoint | Main verified result | Evidence boundary |
+| --- | --- | --- |
+| v227 | Mock interruption and partial-capture controls distinguish ordered attributable output from flattened fragments. | Authored host traces; no serial device. |
+| v228 | Ordered mock replay checks incomplete terminal tails; partial graph ties and missing temporal observations remain indeterminate. | Host only. |
+| v229 | Two-byte temporal recurrence matches 19,683 all-completions transitions; zero lookup-table ROM rather than 7,014 modeled bytes. | Host arithmetic, not target timing. |
+| v230 | Standalone Xtensa temporal leaf matches all 19,683 transitions; 69 linked symbol bytes vs 74/79 compiled C. | Emulator leaf, not application or timing. |
+| v231 | Isolated temporal application reproduces 41 rows with explicit gaps and two logical resets. | QEMU; logical resets are not cold boots. |
+| v232 | Separate opt-in UART0 diagnostics match ordinary application output, but counts include 64 staged cancellation samples. | Emulator only. |
+| v233 | Revised diagnostics count committed samples only; ordinary app output unchanged. | QEMU; native USB compile receipt separate. |
+| v234 | Finite geometry, exact freshness and joint temporal support controls expose failures of relaxed bounds. | Authored controls, no installation result. |
+| v235 | Archived native image evidence is insufficient by itself to distinguish mapping aperture; current owner mapping matters. | Receipt audit/host models. |
+| v236 | Packed exact tally plus membership mask 12 vs 18 nominal bytes; 1,572,864 reversible operations. Frozen [SIMUL](https://simpleloc.github.io/SIMUL-dataset/) threshold comparator defined. | Host and development data; no measured RAM. |
+| v237 | Isolated Xtensa field arithmetic agrees on 1,048,576 combinations; first frozen SIMUL holdout reveals unsupported stair confusion. | Emulator and public dataset replay. |
+| v238 | Independent packed arithmetic and QEMU agree on 133,216 cases; second SIMUL holdout retains stairs limitation. | Finite fixture and public data only. |
+| v239 | 4,587,520 bounded host replacement cases agree with independent oracle; reset provenance cannot be inferred from aggregate captures. | Authored controls. |
+| v240 | Pooled window count is not independent wearer sampling; even full tallies can collide in small codebooks. | Receipt analysis and finite geometry. |
+| v241 | [Sutor dissertation](https://doi.org/10.13016/h5oa-kucv) source review and public IMU timing intake. | Representation evidence, not identity proof. |
+| v242 | Historical [isolated Hamming benchmark](https://github.com/ScivizLabVienna/purehdc-agent/commit/2cdb7168b1b314dc6c52cb6b47644bb16fe680bd) re-parsed; correlated-bit null control. | Same powered board, not independent cold resets or full-stack timing. |
+| v243 | Historical three-hop capture scope and Hamming-distance identity ambiguity; second paired IMU intake. | Archive and authored math. |
+| v244 | Clock-wrap and dataset inventory audit; isolated [TAM benchmark](https://github.com/ScivizLabVienna/purehdc-agent/commit/9aed7cc4f3fd58ea862381c24a441679254763bc) raw logs identical. | Not new timing or population performance. |
+| v245 | Third paired IMU timing intake; [weight-space programming](https://arxiv.org/abs/2612.25872v1) and evaluation caution. | Public-data timing descriptive only. |
+| v246 | [Geometric priors](https://proceedings.mlr.press/v282/chung26a.html) source audit; 45/83 pooled windows meet 30-ms support, highly unequal per pair. | No physical/generalization claim. |
+| v247 | Whole-trial timing support differs from window support; [Creating Intelligence v2](https://arxiv.org/abs/2606.31819v2) idealized memory calculation. | Archive/source audits and authored models. |
+| v248 | [SupHDC](https://arxiv.org/abs/2609.32320v1), [ApproxHDC](https://arxiv.org/abs/2606.26547v1), [Heim](https://doi.org/10.1145/3622797) and related optimization review. Historical emulator timings overlap. | No ESP timing transfer. |
+| v249 | [THDC](https://arxiv.org/abs/2602.00116v1), [PathHD](https://arxiv.org/abs/2512.09369v2), [NSSN](https://zenodo.org/records/20134374) and [HDC4MCAI](https://neurosymbolic.asu.edu/wp-content/uploads/sites/28/2025/03/HDC4MCAI.pdf) source audit. | Classification and retrieval do not establish exact reasoning. |
+| v250 | [Léger](https://arxiv.org/abs/2612.29065v1)-inspired finite retention counterexample; equal aggregate statistics conceal failures on old items. | Evaluation-only, not trained HDC or RSI. |
+| v251 | Fresh host and pinned QEMU replay of unchanged v238: 132,608 accepted/reversed, 608 refused. | Not native USB or board. |
+| v252 | Fresh pinned v231 C/assembly temporal replay: 41 exact rows each. | QEMU, not physical stack or timing. |
+| v253 | Fresh pinned v221 split/fused app replay: 42 reports/960 echoes each. | UART0 emulator, no native USB or timing. |
+| v254 | Conditional count rank needs 6 nominal bytes vs 10 packed full tally, with known codebook/cardinality; storage and transport accounting. | Model, no measured RAM or I/O time. |
+| v255 | Exact mask-only column baseline; ordinal Hamming distances can disagree with scalar magnitude. | Host finite controls. |
+| v256 | Fresh isolated column tally Xtensa leaf; [HoTT-NeSy](https://arxiv.org/abs/2606.17851v2) motivated symmetry/invariant-query control. | QEMU and finite mathematical check. |
+| v257 | Packed columns save table bytes but increase linked leaf size; sign-only representation has ambiguous subset identities. | QEMU/finite controls, no timing. |
+| v258 | Ternary sign output is four bytes, but does not retain magnitude; exact subset retrieval frequently fails despite known cardinality. | Isolated QEMU and authored control. |
+| v259 | Signed-byte Xtensa result preserves all tested magnitudes: 16 vs 64 nominal output bytes. Large similarity margins can still be wrong. | Leaf QEMU and host, not application speed. |
+| v260 | 43,200,960 same-cardinality pairs: no full-tally collisions in tested panels; 132,773 ternary collisions. Local storage validity misses some changed values. | Finite authored control only. |
+| v261 | Third frozen SIMUL holdout; aggregate 350 correct/2 wrong/6 abstain of 358 binary windows; all 44 stairs predicted walking. Threshold-only host arithmetic equivalent with smaller accumulator. | Public data and host checks; no generalization or board. |
+| v262 | Source audit of Theta-Next; paired pressure archive metadata verified but only a 542 MB object is listed. [Turath-Nusantara](https://arxiv.org/abs/2612.34617v1) aggregate attribution caution. | Source/metadata and finite comparison only. |
