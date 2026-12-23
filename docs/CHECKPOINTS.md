@@ -308,3 +308,19 @@ Recovered early-history clarification: standalone v1 proof-of-concept source sur
 | v260 | 43,200,960 same-cardinality pairs: no full-tally collisions in tested panels; 132,773 ternary collisions. Local storage validity misses some changed values. | Finite authored control only. |
 | v261 | Third frozen SIMUL holdout; aggregate 350 correct/2 wrong/6 abstain of 358 binary windows; all 44 stairs predicted walking. Threshold-only host arithmetic equivalent with smaller accumulator. | Public data and host checks; no generalization or board. |
 | v262 | Source audit of Theta-Next; paired pressure archive metadata verified but only a 542 MB object is listed. [Turath-Nusantara](https://arxiv.org/abs/2612.34617v1) aggregate attribution caution. | Source/metadata and finite comparison only. |
+
+## December 23 follow-ups (v263–v273)
+
+| Checkpoint | Main verified result | Evidence boundary |
+| --- | --- | --- |
+| v263 | Isolated threshold arithmetic matches 357,636 authored cases; linked assembly 48 B vs compiled C 39 B. | QEMU application output, not physical timing or boot integrity. |
+| v264 | Frozen [SIMUL](https://simpleloc.github.io/SIMUL-dataset/) stair veto rejected on distinct holdout: loses 45/59 correct walking windows. | Public data replay; no calibration or generalization. |
+| v265 | [Iris](https://doi.org/10.24432/C56C76) ordinal metric comparison; [ProofWriter](https://aclanthology.org/2021.findings-acl.317/) supported-question depth is not full closure depth. | Cached data and host controls. |
+| v266 | Fixed binary HDC digits comparator rejected; actual proof depth and tree-size minima can differ. | Local split and host mathematics. |
+| v267 | Exact wide arithmetic audit on digits; historical v230 artifact correspondence is not full provenance. | Host and historical files. |
+| v268 | Cached [GOTOV](https://doi.org/10.4121/12716081.v2) timestamp replay distinguishes causal age from distinct observations. | File timestamps, not physical synchronization. |
+| v269 | Proof occurrence count differs from distinct source count; GOTOV protocol-label transitions have feasible shared time brackets. | Cached-source audits, not independent behavior labels. |
+| v270 | Finite signed-permutation order sensitivity does not guarantee injectivity; unit conversion check and [SHINE](https://arxiv.org/abs/2612.35729v1) evidence review. | Mathematical and cached data, not a trained architecture. |
+| v271 | SHINE prefix-ranking counterexample and [Creating Intelligence](https://arxiv.org/abs/2606.31819v2) version-specific source eligibility review. | Authored geometry and source audit only. |
+| v272 | [BEIR](https://github.com/beir-cellar/beir/wiki/Datasets-available) split-text overlap audit; SHINE paired-outcome bounds. | Marginal accounting, not model replication or measured performance. |
+| v273 | ProofWriter contextual-key vs standalone-text reuse; [MHEALTH](https://doi.org/10.24432/C5TW22) null-row deletion creates 378 apparent stair windows. | Cached-source replay; no physical or RSI evidence. |
