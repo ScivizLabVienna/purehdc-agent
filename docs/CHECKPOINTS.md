@@ -324,3 +324,17 @@ Recovered early-history clarification: standalone v1 proof-of-concept source sur
 | v271 | SHINE prefix-ranking counterexample and [Creating Intelligence](https://arxiv.org/abs/2606.31819v2) version-specific source eligibility review. | Authored geometry and source audit only. |
 | v272 | [BEIR](https://github.com/beir-cellar/beir/wiki/Datasets-available) split-text overlap audit; SHINE paired-outcome bounds. | Marginal accounting, not model replication or measured performance. |
 | v273 | ProofWriter contextual-key vs standalone-text reuse; [MHEALTH](https://doi.org/10.24432/C5TW22) null-row deletion creates 378 apparent stair windows. | Cached-source replay; no physical or RSI evidence. |
+
+## December 23–24 follow-ups (v274–v280)
+
+| Checkpoint | Main verified result | Evidence boundary |
+| --- | --- | --- |
+| v274 | [Mauna Loa weekly data](https://www.statsmodels.org/stable/datasets/generated/co2.html): positional 52-week lag disagrees with calendar-key predecessor in 416 slots; eight ISO keys absent. [ARC-AGI v1](https://github.com/fchollet/ARC-AGI/tree/399030444e0ab0cc8b4e199870fb20b863846f34): identical input can have different reference output across tasks. | Cached data and exact metadata audit. |
+| v275 | Repeated rational phase rotation: truncation collapses all 288 tested states at depth 32; nearest rounding retains tested round trips but not norms. ARC palette canonicalization changes input matches. | Authored mathematics and pinned source, not a phase-model benchmark. |
+| v276 | [UCI Wine](https://doi.org/10.24432/C5PC7J) fixed leave-one-out nearest-sample comparison; [ProofWriter](https://aclanthology.org/2021.findings-acl.317/) signed annotation audit. | Exact offline comparison, not learned HDC or generalization. |
+| v277 | Wine 255-grid normalized scoring changes all complete rankings; two fixed rational rotations differ in invertibility. [Pairwise p-bit encoding](https://arxiv.org/abs/2612.36427v1) information-loss illustration. | Finite numeric controls and literature, not model or device performance. |
+| v278 | [BEIR](https://github.com/beir-cellar/beir/wiki/Datasets-available) graded relevance flattened to binary loses distinctions; four lossless Digits frame formats compared. | Cached data and storage bytes only. |
+| v279 | ARC input-only symmetry may not match outputs; observed full task context removes observed query violations. [Product Jaccard](https://arxiv.org/abs/2612.38366v1) and [Synthesized Intelligence](https://arxiv.org/abs/2612.39655v1) source review. | Necessary-condition and literature evidence, not solver accuracy. |
+| v280 | Ratio-of-expectations versus expected ratio finite controls; block dependence invalidates an independence-conditioned tail bound in selected cases. | Authored mathematical diagnostics, not empirical HDC errors. |
+
+These checkpoints close the present Pure-HDC follow-up history. The research focus has pivoted; prior physical full-stack and RSI objectives remain unverified.
