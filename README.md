@@ -21,6 +21,22 @@ QUERY mars atmosphere
 ABSTAIN reason=unknown-symbol
 ```
 
+## Research direction update — 2026-12-24 to 2026-12-26
+
+The research program has pivoted toward **Synthesized Intelligence (SI) and Homotopy Type Theory (HoTT)**, with the priority now on independently checkable, bounded neuro-symbolic deduction rather than retrieval accuracy or firmware optimization alone. The E18 release and ESP32-S3 artifacts below remain historical baselines; this is a research direction, not a new software release.
+
+The starting points are [Synthesized Intelligence](https://arxiv.org/abs/2612.39655), [the HoTT Book](https://homotopytypetheory.org/book/), [Creating Intelligence](https://arxiv.org/abs/2606.31819), and established constructive logic. They address different questions: representation, identity and equivalence, associative memory, and validity relative to declared premises. Algebraic reversibility is not logical entailment.
+
+**Verified bounded observations since the pivot (2026-12-26):**
+
+- Five fixed offline evaluations were independently replayed. A synthetic learned-premise diagnostic showed a marked loss in exact conclusion agreement as the supplied deduction depth increased. A separate held-out pair test reached 99.38%, but a simple shortcut matched the outcomes, so it was rejected as evidence of reasoning.
+- On a fixed published-logic example using supplied support sets and synthetic observation features, conclusion agreement was 88.66%, exact support-set agreement 58.72%, and exact support recovery on genuinely supported cases only 23.91%. This is not a learned rule-generation result.
+- In an authored, noiseless named-evidence fixture, 1-, 3- and 8-bit representations each recovered all 1,024 evaluated cases at 4,096 dimensions. Lower-dimensional results differed. The test used known cardinality and supplied rules; it establishes neither a universal precision optimum nor hardware performance.
+- A source-derived mathematical check of [VSGL](https://arxiv.org/abs/2612.12207) found that its published summaries cannot distinguish uniformly labelled six-vertex cubic graphs by triangle existence. Exhaustive enumeration of the 32,768 possible simple labelled graphs gives 70 cubic graphs, of which 10 have no triangles and 60 have two. This limitation of the representation does not contradict the paper's reported classification and regression benchmarks.
+- A finite counterexample to universal named-item recovery in the binary topological associative memory model of [Creating Intelligence](https://arxiv.org/abs/2606.31819) distinguishes historical evidence identity from retrieval similarity. This does not invalidate its reported empirical retrieval results.
+
+These are deliberately bounded observations, not proof of general reasoning, autonomous self-improvement, or physical full-stack performance. The prior numbered public result index remains intact through v280; later research archives are maintained separately. Results above summarize verified evidence rather than claiming that those archives or a new runtime have been published here.
+
 ## Research history and hardware prototype
 
 - [Research history](docs/RESEARCH_HISTORY.md): origin, evidence and major negative results.
