@@ -21,6 +21,14 @@ QUERY mars atmosphere
 ABSTAIN reason=unknown-symbol
 ```
 
+## Current research direction — 2026-12-29
+
+The research focus has shifted to **hyperdimensional neuro-symbolic JEPA** (Joint-Embedding Predictive Architecture). The previous SI/HoTT, pure-HDC and firmware-specific investigations are preserved as historical evidence, rather than continuing as separate research tracks. Independent proof validity remains a key evaluation criterion.
+
+Relevant literature includes [StepJEPA](https://arxiv.org/abs/2611.40377v3), [SJEPA](https://arxiv.org/abs/2608.04060), [RiJEPA](https://arxiv.org/abs/2603.13265), and [Symbolic-JEPA](https://doi.org/10.1145/3856815). These studies address different aspects of latent prediction and symbolic representation; their published results do not establish end-to-end proof-checked hyperdimensional reasoning. Prediction accuracy and logical entailment are distinct quantities. In particular, Symbolic-JEPA's reported conversion metrics are not whole-proof accuracy.
+
+The five previously verified bounded offline evaluations remain the accepted evidence base. This pivot is a research direction, not a new implementation, release, or claim of improved hardware performance or autonomous reasoning. Existing source code and research history remain unchanged.
+
 ## Research direction update — 2026-12-24 to 2026-12-26
 
 The research program has pivoted toward **Synthesized Intelligence (SI) and Homotopy Type Theory (HoTT)**, with the priority now on independently checkable, bounded neuro-symbolic deduction rather than retrieval accuracy or firmware optimization alone. The E18 release and ESP32-S3 artifacts below remain historical baselines; this is a research direction, not a new software release.
